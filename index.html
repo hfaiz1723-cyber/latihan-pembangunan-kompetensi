@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit Latihan &amp; Kompetensi — Hospital Baling</title>
+  <meta name="description" content="Portal rasmi pengurusan latihan dalam perkhidmatan (LDP), mata CPD, pensijilan klinikal dan rekod kompetensi kakitangan Hospital Baling, Kedah." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#utama" class="brand" aria-label="Hospital Baling - Unit Latihan dan Kompetensi">
+        <div class="brand-logo">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FACC15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L3 7l9 5 9-5-9-5z" />
+            <path d="M6 10.5V16c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-5.5" />
+            <path d="M12 12v8" stroke="#38BDF8" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">HOSPITAL BALING</span>
+          <span class="brand-subtitle">Unit Latihan &amp; Kompetensi</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#utama" class="active">Utama</a></li>
+        <li><a href="#kelebihan">Mengenai Kami</a></li>
+        <li><a href="#kursus">Kursus</a></li>
+        <li><a href="#portal-pengurusan">Rekod Kompetensi</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#sumber">Sumber</a></li>
+        <li><a href="#hubungi">Hubungi</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openSearchModalBtn" title="Cari Kursus atau Staf" aria-label="Cari">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8" />
+            <path d="M21 21l-4.35-4.35" />
+          </svg>
+        </button>
+        <div id="authNavSlot" class="auth-nav-slot">
+          <button class="btn btn-outline-light btn-sm" id="openAuthModalBtn">Log Masuk / Daftar</button>
+        </div>
+        <button class="btn btn-gold btn-sm" id="quickRegisterBtn">
+          Daftar Latihan
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </button>
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Buka Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M3 12h18M3 6h18M3 18h18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================== HERO SECTION ======================== -->
+  <section class="hero" id="utama">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-pill">
+          <span>★</span>
+          <span>Portal Rasmi Latihan &amp; Kompetensi • KKM Kedah</span>
+        </div>
+        <h1 class="hero-title">
+          Memperkasa Kemahiran.<br />
+          <span class="text-gold">Membina Kompetensi</span><br />
+          Warga Hospital Baling.
+        </h1>
+        <p class="hero-desc">
+          Platform pengurusan latihan bersepadu untuk penjadualan kursus dalam perkhidmatan (LDP), penjejakan mata CPD, pensijilan klinikal, dan pemantauan kompetensi kakitangan Hospital Baling.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#kursus" class="btn btn-gold">
+            Terokai Kursus
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#portal-pengurusan" class="btn btn-outline-light">
+            Semak Rekod Kompetensi
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="avatar-stack">
+            <span class="avatar-chip">DR</span>
+            <span class="avatar-chip">KJ</span>
+            <span class="avatar-chip">PF</span>
+            <span class="avatar-chip">PP</span>
+          </div>
+          <div class="trust-meta">
+            <span class="trust-stars">★★★★★</span>
+            <span class="trust-text">850+ Warga Kerja Hospital Baling Berdaftar</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-halo">
+          <img src="assets/hospital-baling.jpg" alt="Bangunan Hospital Baling, Kedah" />
+        </div>
+
+        <div class="float-card fc-top">
+          <div class="float-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
+          </div>
+          <div>
+            <strong>Diiktiraf KKM &amp; MMC</strong>
+            <span>Sijil rasmi &amp; mata CPD</span>
+          </div>
+        </div>
+
+        <div class="float-card fc-mid-left">
+          <div class="float-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <div>
+            <strong>850+ Anggota</strong>
+            <span>Klinikal &amp; Sokongan</span>
+          </div>
+        </div>
+
+        <div class="float-card fc-bottom">
+          <div class="float-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M3 3v18h18" />
+              <path d="M18 9l-5 5-4-4-3 3" />
+            </svg>
+          </div>
+          <div>
+            <strong>96% Pematuhan</strong>
+            <span>Sasaran 7 Hari / 40 Jam</span>
+          </div>
+        </div>
+
+        <div class="float-card fc-right">
+          <div class="float-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M12 20h9" />
+              <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4 12.5-12.5z" />
+            </svg>
+          </div>
+          <div>
+            <strong>Jurulatih Pakar</strong>
+            <span>Fasilitator Bertauliah</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ACCREDITATION STRIP ======================== -->
+  <div class="container partner-strip-wrap">
+    <div class="partner-strip">
+      <div class="partner-item">KKM MALAYSIA</div>
+      <div class="partner-item">JKN KEDAH</div>
+      <div class="partner-item">HRMIS / e-LATIHAN</div>
+      <div class="partner-item">MAJLIS PERUBATAN (MMC)</div>
+      <div class="partner-item">LEMBAGA JURURAWAT</div>
+      <div class="partner-item">AKREDITASI MSQH</div>
+    </div>
+  </div>
+
+  <!-- ======================== WHY CHOOSE US / KELEBIHAN ======================== -->
+  <section class="section" id="kelebihan">
+    <div class="container">
+      <div class="section-header-center">
+        <h2 class="section-divider-title">Mengapa Portal Ini?</h2>
+        <p class="section-sub">Memudahkan perancangan latihan tahunan, rekod CPD dan penilaian kompetensi warga Hospital Baling secara telus serta pantas.</p>
+      </div>
+
+      <div class="why-grid">
+        <article class="why-card">
+          <div class="why-icon navy">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h3>Jurulatih Bertauliah</h3>
+          <p>Dikendalikan oleh Pakar Perubatan, Ketua Jururawat &amp; pegawai terlatih KKM.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
+          </div>
+          <h3>Pensijilan &amp; CPD</h3>
+          <p>Sijil digital rasmi dan pengiraan mata CPD/CPE diselaraskan untuk pembaharuan APC.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon navy">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+            </svg>
+          </div>
+          <h3>Simulasi Klinikal</h3>
+          <p>Latihan amali BLS, resusitasi &amp; keselamatan pesakit di makmal kemahiran.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <path d="M7 12h10M7 8h6M7 16h4" />
+            </svg>
+          </div>
+          <h3>Pemantauan 40 Jam</h3>
+          <p>Jejak baki jam latihan tahunan dan notifikasi awal sijil wajib yang hampir tamat.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon navy">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 20V10M18 20V4M6 20v-4" />
+            </svg>
+          </div>
+          <h3>Laluan Kerjaya</h3>
+          <p>Pemetaan jurang kompetensi mengikut gred jawatan, pos basik dan kenaikan pangkat.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 3" />
+            </svg>
+          </div>
+          <h3>Jadual Fleksibel</h3>
+          <p>Pilihan sesi bersemuka, bengkel mengikut syif serta modul e-Pembelajaran kendiri.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FEATURED COURSES / KATALOG KURSUS ======================== -->
+  <section class="section" id="kursus" style="padding-top: 16px;">
+    <div class="container">
+      <div class="courses-toolbar">
+        <div class="courses-title-group">
+          <h2>Kursus &amp; Latihan Terkini</h2>
+        </div>
+
+        <div class="filter-pills" id="courseFilterPills">
+          <button class="pill-btn active" data-category="Semua">Semua Kursus</button>
+          <button class="pill-btn" data-category="Klinikal">Klinikal &amp; Kecemasan</button>
+          <button class="pill-btn" data-category="Kejururawatan">Kejururawatan</button>
+          <button class="pill-btn" data-category="Keselamatan">Keselamatan &amp; Kualiti</button>
+          <button class="pill-btn" data-category="Digital">Pengurusan &amp; ICT</button>
+        </div>
+
+        <a href="#portal-pengurusan" class="btn btn-outline-navy btn-sm" id="jumpAdminCourseBtn">
+          + Tambah / Urus Kursus
+        </a>
+      </div>
+
+      <div class="courses-grid" id="coursesGrid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== DARK NAVY STATS BANNER ======================== -->
+  <section class="stats-banner">
+    <div class="container stats-grid">
+      <div class="stat-box">
+        <div class="stat-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+          </svg>
+        </div>
+        <div>
+          <div class="stat-num" id="statStaffCount">850+</div>
+          <div class="stat-label">Anggota Hospital Berdaftar</div>
+        </div>
+      </div>
+
+      <div class="stat-box">
+        <div class="stat-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+          </svg>
+        </div>
+        <div>
+          <div class="stat-num" id="statCourseCount">120+</div>
+          <div class="stat-label">Kursus &amp; Bengkel Tahunan</div>
+        </div>
+      </div>
+
+      <div class="stat-box">
+        <div class="stat-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+            <path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5" />
+          </svg>
+        </div>
+        <div>
+          <div class="stat-num">45+</div>
+          <div class="stat-label">Fasilitator &amp; Jurulatih Pakar</div>
+        </div>
+      </div>
+
+      <div class="stat-box">
+        <div class="stat-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M8 21h8M12 17v4M7 4h10l1 5a6 6 0 0 1-12 0l1-5z" />
+          </svg>
+        </div>
+        <div>
+          <div class="stat-num" id="statComplianceRate">96%</div>
+          <div class="stat-label">Pematuhan Sasaran 7 Hari LDP</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== INTERACTIVE PORTAL WORKSPACE ======================== -->
+  <section class="portal-section" id="portal-pengurusan">
+    <div class="container">
+      <div class="section-header-center">
+        <h2 class="section-divider-title">Sistem Pengurusan &amp; Rekod Kompetensi</h2>
+        <p class="section-sub">Semak rekod jam latihan kakitangan, status pensijilan wajib (BLS, Kawalan Infeksi, Kebakaran), jana sijil digital serta urus permohonan latihan.</p>
+      </div>
+
+      <div class="portal-shell">
+        <div class="portal-topbar">
+          <div>
+            <strong style="font-size: 1rem;">Papan Pemuka Unit Latihan &amp; Kompetensi</strong>
+            <div style="font-size: 0.78rem; color: rgba(255,255,255,0.72);">Hospital Baling • Data Sesi Tahun 2026/2027</div>
+          </div>
+
+          <div class="portal-tabs" id="portalTabs">
+            <button class="portal-tab active" data-tab="tab-kompetensi">
+              📋 Rekod Kompetensi Staf
+            </button>
+            <button class="portal-tab" data-tab="tab-permohonan">
+              📝 Permohonan Latihan (<span id="pendingCountBadge">3</span>)
+            </button>
+            <button class="portal-tab" data-tab="tab-pentadbir">
+              ⚙️ Pentadbir: Tambah Kursus
+            </button>
+            <button class="portal-tab" data-tab="tab-akaun">
+              👥 Pengguna &amp; Pentadbir (<span id="userCountBadge">2</span>)
+            </button>
+          </div>
+        </div>
+
+        <div class="portal-body">
+          <!-- TAB 1: REKOD KOMPETENSI STAF -->
+          <div class="portal-panel active" id="tab-kompetensi">
+            <div class="kpi-mini-row" id="staffKpiRow">
+              <!-- Populated by JS -->
+            </div>
+
+            <div id="shortfallAlertBanner" class="shortfall-alert-banner" style="display: none;">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="portal-controls">
+              <div class="search-input-wrap">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="M21 21l-4.35-4.35" />
+                </svg>
+                <input type="text" id="staffSearchInput" placeholder="Cari nama staf, no. kad pengenalan/ID atau jawatan..." />
+              </div>
+
+              <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                <select class="select-control" id="unitFilterSelect">
+                  <option value="Semua">Semua Jabatan / Unit</option>
+                  <option value="Kecemasan & Trauma">Kecemasan &amp; Trauma</option>
+                  <option value="Unit Kejururawatan">Unit Kejururawatan</option>
+                  <option value="Jabatan Perubatan">Jabatan Perubatan</option>
+                  <option value="Jabatan Farmasi">Jabatan Farmasi</option>
+                  <option value="Pengurusan & Sumber Manusia">Pengurusan &amp; Sumber Manusia</option>
+                </select>
+
+                <select class="select-control" id="statusFilterSelect">
+                  <option value="Semua">Semua Status Sijil</option>
+                  <option value="Kurang40">⚠️ Tak Cukup 40 Jam</option>
+                  <option value="Sah">Kompetensi Lengkap / Sah</option>
+                  <option value="Amaran">Perlu Pembaharuan</option>
+                  <option value="Tamat">Belum Capai 40 Jam</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Anggota &amp; Jawatan</th>
+                    <th>Jabatan / Unit</th>
+                    <th>Jam Latihan (Sasaran 40j)</th>
+                    <th>Mata CPD</th>
+                    <th>Sijil Wajib (BLS / IPC)</th>
+                    <th>Status</th>
+                    <th>Tindakan</th>
+                  </tr>
+                </thead>
+                <tbody id="staffTableBody">
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- TAB 2: PERMOHONAN & PENDAFTARAN -->
+          <div class="portal-panel" id="tab-permohonan">
+            <div class="portal-controls">
+              <div>
+                <h3 style="font-size: 1.05rem; color: var(--navy-900); font-weight: 800;">Senarai Permohonan Kursus Staf</h3>
+                <p style="font-size: 0.82rem; color: var(--text-muted);">Luluskan atau semak pendaftaran peserta bagi kursus Hospital Baling.</p>
+              </div>
+              <button class="btn btn-gold btn-sm" id="openRegisterFromTabBtn">+ Daftar Peserta Baharu</button>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Nama Pemohon &amp; Gred</th>
+                    <th>Unit / Wad</th>
+                    <th>Kursus Dipohon</th>
+                    <th>Tarikh Mohon</th>
+                    <th>Status Kelulusan</th>
+                    <th>Tindakan Pentadbir</th>
+                  </tr>
+                </thead>
+                <tbody id="registrationsTableBody">
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- TAB 3: PENTADBIR TAMBAH KURSUS & REKOD JAM -->
+          <div class="portal-panel" id="tab-pentadbir">
+            <div id="adminLockNotice" class="admin-notice-banner" style="display: none;"></div>
+            <div class="admin-grid">
+              <form class="form-card" id="addCourseForm">
+                <h3>Terbitkan Kursus Latihan Baharu</h3>
+                <div class="form-group">
+                  <label for="newCourseTitle">Tajuk Kursus / Bengkel</label>
+                  <input type="text" id="newCourseTitle" required placeholder="Cth: Bengkel Pengurusan Trauma Pediatrik" />
+                </div>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="newCourseCategory">Kategori</label>
+                    <select id="newCourseCategory">
+                      <option value="Klinikal">Klinikal &amp; Kecemasan</option>
+                      <option value="Kejururawatan">Kejururawatan</option>
+                      <option value="Keselamatan">Keselamatan &amp; Kualiti</option>
+                      <option value="Digital">Pengurusan &amp; ICT</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="newCourseBadge">Label Keutamaan</label>
+                    <select id="newCourseBadge">
+                      <option value="BARU">BARU</option>
+                      <option value="WAJIB">WAJIB</option>
+                      <option value="POPULAR">POPULAR</option>
+                      <option value="TRENDING">TRENDING</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="newCourseHours">Tempoh (Jam)</label>
+                    <input type="number" id="newCourseHours" min="1" max="40" value="8" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="newCourseCpd">Mata CPD</label>
+                    <input type="number" id="newCourseCpd" min="1" max="30" value="8" required />
+                  </div>
+                </div>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="newCourseTrainer">Penceramah / Penyelaras</label>
+                    <input type="text" id="newCourseTrainer" required placeholder="Cth: Dr. Farhana Yusof" />
+                  </div>
+                  <div class="form-group">
+                    <label for="newCourseSeats">Kuota Peserta</label>
+                    <input type="number" id="newCourseSeats" min="5" max="200" value="40" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="newCourseDate">Tarikh &amp; Lokasi</label>
+                  <input type="text" id="newCourseDate" required placeholder="Cth: 24 Jan 2027 • Dewan Utama Hospital Baling" />
+                </div>
+                <button type="submit" class="btn btn-navy" style="width: 100%;">Simpan &amp; Siarkan ke Katalog</button>
+              </form>
+
+              <form class="form-card" id="logHoursForm">
+                <h3>Kemas Kini Jam Latihan &amp; Sijil Kompetensi Staf</h3>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 14px;">
+                  Tambah jam latihan LDP yang telah disempurnakan oleh kakitangan untuk mengemas kini pematuhan secara langsung.
+                </p>
+                <div class="form-group">
+                  <label for="logStaffSelect">Pilih Kakitangan</label>
+                  <select id="logStaffSelect"></select>
+                </div>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="logHoursAdd">Jam Latihan Tambahan</label>
+                    <input type="number" id="logHoursAdd" min="1" max="24" value="7" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="logCpdAdd">Mata CPD Tambahan</label>
+                    <input type="number" id="logCpdAdd" min="0" max="20" value="6" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="logCertRenew">Pembaharuan Sijil Wajib (Pilihan)</label>
+                  <select id="logCertRenew">
+                    <option value="">Tiada pembaharuan sijil khusus</option>
+                    <option value="bls">Perbaharui Sijil BLS (Sah 2 Tahun)</option>
+                    <option value="ipc">Perbaharui Sijil Kawalan Infeksi (IPC)</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 6px;">Kemas Kini Rekod Kompetensi</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- TAB 4: SENARAI AKAUN PENGGUNA & PENTADBIR -->
+          <div class="portal-panel" id="tab-akaun">
+            <div class="portal-controls">
+              <div>
+                <h3 style="font-size: 1.05rem; color: var(--navy-900); font-weight: 800;">Senarai Akaun Pengguna &amp; Pentadbir</h3>
+                <p style="font-size: 0.82rem; color: var(--text-muted);">Urus pendaftaran akaun baharu kakitangan dan pentadbir Unit Latihan &amp; Kompetensi Hospital Baling.</p>
+              </div>
+              <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                <button class="btn btn-outline-navy btn-sm" id="openRegisterUserShortcutBtn">+ Daftar Pengguna</button>
+                <button class="btn btn-gold btn-sm" id="openRegisterAdminShortcutBtn">+ Daftar Pentadbir</button>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Nama &amp; No. ID</th>
+                    <th>Jawatan &amp; Unit</th>
+                    <th>Emel KKM</th>
+                    <th>Peranan Akaun</th>
+                    <th>Tindakan</th>
+                  </tr>
+                </thead>
+                <tbody id="accountsTableBody">
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== OUR PROGRAMS + CTA CARD ======================== -->
+  <section class="section" id="program">
+    <div class="container">
+      <div class="section-header-center">
+        <h2 class="section-divider-title">Program Latihan Utama</h2>
+        <p class="section-sub">Struktur pembangunan kompetensi menyeluruh untuk semua skim perkhidmatan di Hospital Baling.</p>
+      </div>
+
+      <div class="programs-layout">
+        <div class="programs-grid">
+          <div class="program-card">
+            <div class="program-illus">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+                <path d="M7 10l3 3 7-7" stroke="#F4B41A" stroke-width="2.2" />
+              </svg>
+            </div>
+            <h3>Latihan Dalam Perkhidmatan</h3>
+            <p>Sasaran wajib minimum 7 hari / 40 jam latihan berkualiti setahun.</p>
+          </div>
+
+          <div class="program-card">
+            <div class="program-illus">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#2563EB" stroke-width="2" />
+              </svg>
+            </div>
+            <h3>Pensijilan Klinikal</h3>
+            <p>Kursus BLS, ACLS, NRP &amp; pengurusan kecemasan trauma bersepadu.</p>
+          </div>
+
+          <div class="program-card">
+            <div class="program-illus">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M16 11l2 2 4-4" stroke="#10B981" stroke-width="2.2" />
+              </svg>
+            </div>
+            <h3>Orientasi Staf Baharu</h3>
+            <p>Program suai kenal pegawai lantikan baharu, HO &amp; jururawat pelatih.</p>
+          </div>
+
+          <div class="program-card">
+            <div class="program-illus">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="#F4B41A" />
+              </svg>
+            </div>
+            <h3>Pembelajaran e-LDP</h3>
+            <p>Modul kendiri dalam talian &amp; webinar klinikal JKN Kedah.</p>
+          </div>
+
+          <div class="program-card">
+            <div class="program-illus">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-4" stroke="#2563EB" stroke-width="2" />
+              </svg>
+            </div>
+            <h3>Kualiti &amp; Akreditasi</h3>
+            <p>Bengkel piawaian MSQH, keselamatan pesakit &amp; kawalan infeksi.</p>
+          </div>
+        </div>
+
+        <div class="cta-dark-card">
+          <h3>Sedia Tingkatkan Kompetensi?</h3>
+          <p>Hubungi Unit Latihan &amp; Kompetensi Hospital Baling untuk permohonan kursus luaran atau penganjuran bengkel jabatan.</p>
+          <button class="btn btn-gold" id="ctaConsultBtn" style="width: 100%;">
+            Mohon Kursus Sekarang →
+          </button>
+          <div class="cta-phone">
+            Atau Hubungi Unit Latihan
+            <strong>04-470 1333 (Samb. 214)</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIALS + RESOURCES + NEWSLETTER ======================== -->
+  <section class="section" id="sumber" style="padding-top: 10px;">
+    <div class="container bottom-triad">
+      <!-- Testimonials -->
+      <div class="panel-box">
+        <div class="panel-head">
+          <h3>Apa Kata Warga Kerja</h3>
+          <div class="carousel-btns">
+            <button class="carousel-btn" id="prevTestimonialBtn" aria-label="Sebelum">‹</button>
+            <button class="carousel-btn" id="nextTestimonialBtn" aria-label="Seterusnya">›</button>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonialContainer">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Latest Resources -->
+      <div class="panel-box">
+        <div class="panel-head">
+          <h3>Sumber &amp; Pekeliling Terkini</h3>
+          <a href="#portal-pengurusan" style="font-size: 0.78rem; font-weight: 700; color: var(--navy-800);">Lihat Semua →</a>
+        </div>
+        <div class="resources-grid" id="resourcesGrid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Newsletter / Alert Card -->
+      <div class="newsletter-card">
+        <h3>Notis Takwim Latihan</h3>
+        <p>Masukkan emel rasmi KKM anda untuk menerima jadual kursus bulanan dan peringatan pembaharuan sijil.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" required placeholder="nama@moh.gov.my" />
+          <button type="submit" aria-label="Langgan">→</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" id="hubungi">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom: 14px;">
+            <div class="brand-logo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FACC15" stroke-width="2.2">
+                <path d="M12 2L3 7l9 5 9-5-9-5z" />
+                <path d="M6 10.5V16c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-5.5" />
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title">HOSPITAL BALING</span>
+              <span class="brand-subtitle">Unit Latihan &amp; Kompetensi</span>
+            </div>
+          </div>
+          <p style="font-size: 0.82rem; line-height: 1.65; margin-bottom: 10px;">
+            Jalan Hospital, 09100 Baling, Kedah Darul Aman.<br />
+            Komited melahirkan warga kerja kesihatan yang berilmu, cekap dan berintegriti.
+          </p>
+          <p style="font-size: 0.8rem; color: var(--gold-400);">
+            Emel: latihan.hbaling@moh.gov.my • Tel: 04-470 1333
+          </p>
+        </div>
+
+        <div>
+          <h4>Pautan Pantas</h4>
+          <ul>
+            <li><a href="#utama">Utama</a></li>
+            <li><a href="#kelebihan">Mengenai Unit Latihan</a></li>
+            <li><a href="#kursus">Katalog Kursus</a></li>
+            <li><a href="#portal-pengurusan">Rekod Kompetensi</a></li>
+            <li><a href="#hubungi">Hubungi Kami</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Kategori Latihan</h4>
+          <ul>
+            <li><a href="#kursus">Klinikal &amp; Kecemasan</a></li>
+            <li><a href="#kursus">Kejururawatan</a></li>
+            <li><a href="#kursus">Kawalan Infeksi (IPC)</a></li>
+            <li><a href="#kursus">Keselamatan &amp; Kualiti</a></li>
+            <li><a href="#kursus">Pengurusan &amp; ICT</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Program</h4>
+          <ul>
+            <li><a href="#program">Latihan Dalam Perkhidmatan</a></li>
+            <li><a href="#program">Pensijilan BLS / ACLS</a></li>
+            <li><a href="#program">Orientasi Staf Baharu</a></li>
+            <li><a href="#program">Modul e-LDP</a></li>
+            <li><a href="#program">Akreditasi MSQH</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Dokumen &amp; Panduan</h4>
+          <ul>
+            <li><a href="#sumber">Takwim Latihan 2026/2027</a></li>
+            <li><a href="#sumber">Garis Panduan 40 Jam</a></li>
+            <li><a href="#sumber">Manual Pengisian HRMIS</a></li>
+            <li><a href="#sumber">Borang Permohonan Luar</a></li>
+            <li><a href="#sumber">Soalan Lazim (FAQ)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Unit Latihan &amp; Kompetensi, Hospital Baling, Kedah. Hak Cipta Terpelihara.</span>
+        <div style="display: flex; align-items: center; gap: 18px;">
+          <a href="#sumber">Dasar Privasi</a>
+          <a href="#sumber">Piagam Pelanggan</a>
+          <button class="back-top-btn" id="backToTopBtn" title="Kembali ke atas" aria-label="Kembali ke atas">↑</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== MODALS ======================== -->
+  <!-- 1. Modal Pendaftaran Kursus -->
+  <div class="modal-backdrop" id="registerModal">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3>Borang Pendaftaran Kursus / Latihan</h3>
+        <button class="modal-close" data-close-modal="registerModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="courseRegistrationForm">
+          <div class="form-group">
+            <label for="regCourseSelect">Kursus Dipilih</label>
+            <select id="regCourseSelect" required></select>
+          </div>
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="regStaffName">Nama Penuh Staf</label>
+              <input type="text" id="regStaffName" required placeholder="Cth: Nurul Aina binti Razak" />
+            </div>
+            <div class="form-group">
+              <label for="regStaffGrade">Jawatan &amp; Gred</label>
+              <input type="text" id="regStaffGrade" required placeholder="Cth: Jururawat Terlatih U29" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="regStaffUnit">Jabatan / Wad / Unit</label>
+              <select id="regStaffUnit">
+                <option value="Kecemasan & Trauma">Kecemasan &amp; Trauma</option>
+                <option value="Unit Kejururawatan">Unit Kejururawatan</option>
+                <option value="Jabatan Perubatan">Jabatan Perubatan</option>
+                <option value="Jabatan Farmasi">Jabatan Farmasi</option>
+                <option value="Pengurusan & Sumber Manusia">Pengurusan &amp; Sumber Manusia</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="regStaffPhone">No. Telefon / Sambungan</label>
+              <input type="text" id="regStaffPhone" required placeholder="Cth: 013-4567890" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="regNotes">Catatan / Keperluan Khas (Pilihan)</label>
+            <textarea id="regNotes" rows="2" placeholder="Cth: Mohon sesi pagi selepas tamat syif malam"></textarea>
+          </div>
+          <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px;">
+            <button type="button" class="btn btn-outline-navy" data-close-modal="registerModal">Batal</button>
+            <button type="submit" class="btn btn-gold">Hantar Permohonan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Modal Profil Kompetensi & Sijil Digital Staf -->
+  <div class="modal-backdrop" id="certModal">
+    <div class="modal-dialog" style="max-width: 680px;">
+      <div class="modal-head">
+        <h3>Rekod Kompetensi &amp; Penyata Sijil Digital</h3>
+        <button class="modal-close" data-close-modal="certModal">✕</button>
+      </div>
+      <div class="modal-body" id="certPrintArea">
+        <!-- Populated by JS -->
+      </div>
+      <div style="padding: 0 24px 22px; display: flex; justify-content: flex-end; gap: 10px;">
+        <button class="btn btn-outline-navy" data-close-modal="certModal">Tutup</button>
+        <button class="btn btn-gold" onclick="window.print()">🖨️ Cetak Penyata Kompetensi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Modal Carian Pantas -->
+  <div class="modal-backdrop" id="searchModal">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3>Carian Pantas Kursus &amp; Kakitangan</h3>
+        <button class="modal-close" data-close-modal="searchModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="search-input-wrap" style="max-width: 100%; margin-bottom: 16px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8" />
+            <path d="M21 21l-4.35-4.35" />
+          </svg>
+          <input type="text" id="globalSearchInput" placeholder="Taip tajuk kursus, nama staf, atau unit..." />
+        </div>
+        <div id="globalSearchResults" style="display: flex; flex-direction: column; gap: 10px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Modal Bacaan Sumber / Pekeliling -->
+  <div class="modal-backdrop" id="resourceModal">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="resourceModalTitle">Maklumat Sumber</h3>
+        <button class="modal-close" data-close-modal="resourceModal">✕</button>
+      </div>
+      <div class="modal-body" id="resourceModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 5. Modal Log Masuk & Daftar Pengguna / Pentadbir -->
+  <div class="modal-backdrop" id="authModal">
+    <div class="modal-dialog" style="max-width: 560px;">
+      <div class="modal-head">
+        <h3>Akaun Pengguna &amp; Pentadbir</h3>
+        <button class="modal-close" data-close-modal="authModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="auth-mode-tabs" id="authModeTabs">
+          <button type="button" class="auth-mode-btn active" data-auth-mode="login">Log Masuk</button>
+          <button type="button" class="auth-mode-btn" data-auth-mode="register">Daftar Akaun Baharu</button>
+        </div>
+
+        <div class="role-selector" id="authRoleSelector">
+          <button type="button" class="role-card active" data-role="pengguna">
+            <span class="role-icon">👤</span>
+            <div>
+              <strong>Pengguna (Staf)</strong>
+              <span>Semak rekod CPD &amp; daftar kursus</span>
+            </div>
+          </button>
+          <button type="button" class="role-card" data-role="pentadbir">
+            <span class="role-icon">🛡️</span>
+            <div>
+              <strong>Pentadbir (ULKHB)</strong>
+              <span>Lulus permohonan &amp; urus kursus</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Borang Log Masuk -->
+        <form id="authLoginForm">
+          <div class="form-group">
+            <label for="authLoginId">No. ID Staf atau Emel Rasmi</label>
+            <input type="text" id="authLoginId" required placeholder="Cth: HB-0388 atau siti.aminah@moh.gov.my" />
+          </div>
+          <div class="form-group">
+            <label for="authLoginPass">Kata Laluan</label>
+            <input type="password" id="authLoginPass" required placeholder="Masukkan kata laluan" />
+          </div>
+
+          <div class="demo-creds-box">
+            <span>Ujian Pantas Demo:</span>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:6px;">
+              <button type="button" class="btn btn-outline-navy btn-sm" id="demoStaffLoginBtn">Log Masuk Demo Staf</button>
+              <button type="button" class="btn btn-gold btn-sm" id="demoAdminLoginBtn">Log Masuk Demo Pentadbir</button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-navy" style="width: 100%; margin-top: 14px;">Log Masuk Sekarang →</button>
+        </form>
+
+        <!-- Borang Daftar Akaun Baharu -->
+        <form id="authRegisterForm" style="display: none;">
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="regAccName">Nama Penuh</label>
+              <input type="text" id="regAccName" required placeholder="Cth: Ahmad Zaki bin Yusof" />
+            </div>
+            <div class="form-group">
+              <label for="regAccId">No. ID Staf / Pentadbir</label>
+              <input type="text" id="regAccId" required placeholder="Cth: HB-0825" />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="regAccGrade">Jawatan &amp; Gred</label>
+              <input type="text" id="regAccGrade" required placeholder="Cth: Pegawai Perubatan UD44" />
+            </div>
+            <div class="form-group">
+              <label for="regAccUnit">Jabatan / Unit</label>
+              <select id="regAccUnit">
+                <option value="Kecemasan & Trauma">Kecemasan &amp; Trauma</option>
+                <option value="Unit Kejururawatan">Unit Kejururawatan</option>
+                <option value="Jabatan Perubatan">Jabatan Perubatan</option>
+                <option value="Jabatan Farmasi">Jabatan Farmasi</option>
+                <option value="Pengurusan & Sumber Manusia">Pengurusan &amp; Sumber Manusia</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="regAccEmail">Emel Rasmi KKM</label>
+              <input type="email" id="regAccEmail" required placeholder="nama@moh.gov.my" />
+            </div>
+            <div class="form-group">
+              <label for="regAccPass">Cipta Kata Laluan</label>
+              <input type="password" id="regAccPass" required minlength="4" placeholder="Minimum 4 aksara" />
+            </div>
+          </div>
+
+          <div class="form-group" id="adminSecretGroup" style="display: none;">
+            <label for="regAccAdminCode">Kod Pengesahan Pentadbir Unit Latihan</label>
+            <input type="text" id="regAccAdminCode" placeholder="Masukkan kod pengesahan pentadbir" />
+            <small style="color: var(--text-muted); font-size: 0.74rem; display:block; margin-top:4px;">
+              Petunjuk demo: Gunakan kod <strong>ULKHB-2026</strong> untuk mendaftar sebagai Pentadbir.
+            </small>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 8px;">Daftar Akaun Sekarang →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
